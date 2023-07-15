@@ -1,1 +1,0 @@
-To all those who found the joke offensive, Find God
